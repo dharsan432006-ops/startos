@@ -1,0 +1,29 @@
+{
+  "name": "@startos/database",
+  "version": "0.1.0",
+  "private": true,
+  "main": "./src/index.ts",
+  "types": "./src/index.ts",
+  "scripts": {
+    "db:generate": "prisma generate",
+    "db:migrate": "prisma migrate dev",
+    "db:migrate:prod": "prisma migrate deploy",
+    "db:seed": "tsx prisma/seed.ts",
+    "db:studio": "prisma studio",
+    "typecheck": "tsc --noEmit",
+    "clean": "rm -rf node_modules dist"
+  },
+  "dependencies": {
+    "@prisma/client": "^6.1.0"
+  },
+  "devDependencies": {
+    "@types/pg": "^8.20.0",
+    "bcryptjs": "^2.4.3",
+    "pg": "^8.22.0",
+    "pg-mem": "^3.0.14",
+    "postgresql": "^0.0.1",
+    "prisma": "^6.1.0",
+    "tsx": "^4.23.0",
+    "typescript": "^5.7.0"
+  }
+}
